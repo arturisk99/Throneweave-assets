@@ -1,0 +1,3849 @@
+﻿{
+    "generatedAt":  "2026-08-14T11:53:09.5813557Z",
+    "version":  2,
+    "races":  24,
+    "callings":  20,
+    "combinations":  480,
+    "images":  [
+                   {
+                       "race":  "Human",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/human/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/vanguard.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/human/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/steward.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/human/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/arcanist.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/human/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/whisper.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/human/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/warden.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/human/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/pathfinder.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/human/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/sage.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/human/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/marauder.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/human/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/cleric.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/human/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/necromancer.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/human/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/tactician.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/human/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/artificer.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/human/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/merchant.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/human/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/berserker.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/human/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/inquisitor.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/human/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/diplomat.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/human/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/ranger.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/human/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/warlock.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/human/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Human",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/human/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/human/apothecary.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/high-elf/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/vanguard.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/high-elf/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/steward.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/high-elf/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/arcanist.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/high-elf/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/whisper.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/high-elf/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/warden.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/high-elf/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/pathfinder.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/high-elf/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/sage.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/high-elf/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/marauder.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/high-elf/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/cleric.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/high-elf/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/necromancer.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/high-elf/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/tactician.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/high-elf/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/artificer.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/high-elf/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/merchant.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/high-elf/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/berserker.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/high-elf/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/inquisitor.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/high-elf/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/diplomat.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/high-elf/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/ranger.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/high-elf/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/warlock.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/high-elf/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/siege-engineer.png"
+                   },
+                   {
+                       "race":  "High Elf",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/high-elf/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/high-elf/apothecary.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/wood-elf/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/vanguard.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/wood-elf/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/steward.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/wood-elf/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/arcanist.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/wood-elf/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/whisper.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/wood-elf/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/warden.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/wood-elf/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/pathfinder.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/wood-elf/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/sage.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/wood-elf/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/marauder.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/wood-elf/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/cleric.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/wood-elf/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/necromancer.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/wood-elf/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/tactician.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/wood-elf/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/artificer.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/wood-elf/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/merchant.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/wood-elf/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/berserker.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/wood-elf/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/inquisitor.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/wood-elf/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/diplomat.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/wood-elf/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/ranger.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/wood-elf/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/warlock.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/wood-elf/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Wood Elf",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/wood-elf/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/wood-elf/apothecary.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/dark-elf/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/vanguard.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/dark-elf/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/steward.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/dark-elf/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/arcanist.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/dark-elf/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/whisper.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/dark-elf/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/warden.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/dark-elf/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/pathfinder.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/dark-elf/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/sage.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/dark-elf/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/marauder.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/dark-elf/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/cleric.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/dark-elf/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/necromancer.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/dark-elf/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/tactician.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/dark-elf/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/artificer.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/dark-elf/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/merchant.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/dark-elf/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/berserker.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/dark-elf/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/inquisitor.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/dark-elf/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/diplomat.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/dark-elf/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/ranger.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/dark-elf/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/warlock.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/dark-elf/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Dark Elf",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/dark-elf/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dark-elf/apothecary.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/dwarf/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/vanguard.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/dwarf/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/steward.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/dwarf/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/arcanist.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/dwarf/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/whisper.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/dwarf/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/warden.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/dwarf/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/pathfinder.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/dwarf/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/sage.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/dwarf/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/marauder.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/dwarf/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/cleric.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/dwarf/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/necromancer.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/dwarf/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/tactician.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/dwarf/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/artificer.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/dwarf/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/merchant.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/dwarf/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/berserker.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/dwarf/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/inquisitor.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/dwarf/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/diplomat.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/dwarf/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/ranger.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/dwarf/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/warlock.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/dwarf/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Dwarf",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/dwarf/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dwarf/apothecary.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/orc/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/vanguard.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/orc/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/steward.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/orc/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/arcanist.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/orc/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/whisper.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/orc/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/warden.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/orc/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/pathfinder.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/orc/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/sage.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/orc/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/marauder.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/orc/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/cleric.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/orc/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/necromancer.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/orc/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/tactician.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/orc/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/artificer.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/orc/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/merchant.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/orc/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/berserker.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/orc/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/inquisitor.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/orc/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/diplomat.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/orc/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/ranger.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/orc/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/warlock.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/orc/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Orc",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/orc/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/orc/apothecary.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/goblin/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/vanguard.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/goblin/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/steward.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/goblin/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/arcanist.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/goblin/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/whisper.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/goblin/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/warden.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/goblin/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/pathfinder.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/goblin/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/sage.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/goblin/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/marauder.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/goblin/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/cleric.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/goblin/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/necromancer.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/goblin/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/tactician.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/goblin/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/artificer.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/goblin/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/merchant.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/goblin/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/berserker.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/goblin/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/inquisitor.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/goblin/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/diplomat.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/goblin/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/ranger.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/goblin/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/warlock.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/goblin/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Goblin",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/goblin/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/goblin/apothecary.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/undead/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/vanguard.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/undead/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/steward.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/undead/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/arcanist.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/undead/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/whisper.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/undead/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/warden.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/undead/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/pathfinder.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/undead/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/sage.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/undead/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/marauder.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/undead/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/cleric.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/undead/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/necromancer.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/undead/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/tactician.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/undead/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/artificer.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/undead/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/merchant.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/undead/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/berserker.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/undead/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/inquisitor.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/undead/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/diplomat.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/undead/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/ranger.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/undead/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/warlock.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/undead/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Undead",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/undead/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/undead/apothecary.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/halfling/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/vanguard.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/halfling/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/steward.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/halfling/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/arcanist.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/halfling/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/whisper.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/halfling/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/warden.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/halfling/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/pathfinder.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/halfling/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/sage.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/halfling/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/marauder.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/halfling/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/cleric.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/halfling/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/necromancer.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/halfling/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/tactician.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/halfling/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/artificer.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/halfling/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/merchant.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/halfling/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/berserker.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/halfling/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/inquisitor.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/halfling/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/diplomat.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/halfling/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/ranger.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/halfling/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/warlock.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/halfling/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Halfling",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/halfling/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/halfling/apothecary.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/gnome/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/vanguard.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/gnome/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/steward.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/gnome/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/arcanist.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/gnome/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/whisper.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/gnome/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/warden.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/gnome/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/pathfinder.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/gnome/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/sage.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/gnome/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/marauder.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/gnome/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/cleric.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/gnome/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/necromancer.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/gnome/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/tactician.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/gnome/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/artificer.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/gnome/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/merchant.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/gnome/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/berserker.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/gnome/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/inquisitor.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/gnome/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/diplomat.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/gnome/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/ranger.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/gnome/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/warlock.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/gnome/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Gnome",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/gnome/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/gnome/apothecary.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/troll/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/vanguard.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/troll/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/steward.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/troll/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/arcanist.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/troll/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/whisper.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/troll/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/warden.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/troll/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/pathfinder.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/troll/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/sage.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/troll/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/marauder.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/troll/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/cleric.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/troll/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/necromancer.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/troll/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/tactician.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/troll/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/artificer.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/troll/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/merchant.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/troll/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/berserker.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/troll/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/inquisitor.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/troll/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/diplomat.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/troll/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/ranger.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/troll/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/warlock.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/troll/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Troll",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/troll/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/troll/apothecary.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/lizardfolk/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/vanguard.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/lizardfolk/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/steward.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/lizardfolk/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/arcanist.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/lizardfolk/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/whisper.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/lizardfolk/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/warden.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/lizardfolk/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/pathfinder.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/lizardfolk/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/sage.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/lizardfolk/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/marauder.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/lizardfolk/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/cleric.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/lizardfolk/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/necromancer.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/lizardfolk/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/tactician.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/lizardfolk/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/artificer.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/lizardfolk/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/merchant.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/lizardfolk/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/berserker.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/lizardfolk/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/inquisitor.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/lizardfolk/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/diplomat.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/lizardfolk/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/ranger.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/lizardfolk/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/warlock.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/lizardfolk/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Lizardfolk",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/lizardfolk/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lizardfolk/apothecary.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/minotaur/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/vanguard.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/minotaur/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/steward.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/minotaur/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/arcanist.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/minotaur/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/whisper.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/minotaur/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/warden.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/minotaur/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/pathfinder.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/minotaur/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/sage.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/minotaur/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/marauder.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/minotaur/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/cleric.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/minotaur/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/necromancer.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/minotaur/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/tactician.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/minotaur/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/artificer.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/minotaur/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/merchant.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/minotaur/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/berserker.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/minotaur/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/inquisitor.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/minotaur/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/diplomat.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/minotaur/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/ranger.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/minotaur/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/warlock.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/minotaur/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Minotaur",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/minotaur/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/minotaur/apothecary.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/dragonborn/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/vanguard.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/dragonborn/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/steward.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/dragonborn/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/arcanist.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/dragonborn/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/whisper.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/dragonborn/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/warden.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/dragonborn/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/pathfinder.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/dragonborn/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/sage.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/dragonborn/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/marauder.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/dragonborn/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/cleric.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/dragonborn/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/necromancer.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/dragonborn/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/tactician.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/dragonborn/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/artificer.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/dragonborn/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/merchant.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/dragonborn/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/berserker.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/dragonborn/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/inquisitor.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/dragonborn/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/diplomat.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/dragonborn/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/ranger.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/dragonborn/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/warlock.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/dragonborn/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Dragonborn",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/dragonborn/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/dragonborn/apothecary.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/fae/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/vanguard.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/fae/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/steward.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/fae/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/arcanist.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/fae/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/whisper.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/fae/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/warden.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/fae/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/pathfinder.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/fae/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/sage.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/fae/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/marauder.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/fae/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/cleric.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/fae/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/necromancer.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/fae/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/tactician.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/fae/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/artificer.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/fae/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/merchant.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/fae/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/berserker.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/fae/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/inquisitor.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/fae/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/diplomat.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/fae/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/ranger.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/fae/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/warlock.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/fae/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Fae",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/fae/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/fae/apothecary.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/demonkin/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/vanguard.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/demonkin/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/steward.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/demonkin/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/arcanist.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/demonkin/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/whisper.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/demonkin/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/warden.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/demonkin/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/pathfinder.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/demonkin/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/sage.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/demonkin/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/marauder.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/demonkin/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/cleric.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/demonkin/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/necromancer.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/demonkin/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/tactician.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/demonkin/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/artificer.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/demonkin/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/merchant.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/demonkin/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/berserker.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/demonkin/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/inquisitor.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/demonkin/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/diplomat.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/demonkin/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/ranger.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/demonkin/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/warlock.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/demonkin/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Demonkin",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/demonkin/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/demonkin/apothecary.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/giant/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/vanguard.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/giant/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/steward.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/giant/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/arcanist.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/giant/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/whisper.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/giant/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/warden.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/giant/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/pathfinder.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/giant/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/sage.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/giant/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/marauder.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/giant/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/cleric.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/giant/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/necromancer.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/giant/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/tactician.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/giant/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/artificer.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/giant/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/merchant.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/giant/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/berserker.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/giant/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/inquisitor.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/giant/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/diplomat.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/giant/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/ranger.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/giant/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/warlock.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/giant/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Giant",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/giant/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/giant/apothecary.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/vampire/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/vanguard.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/vampire/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/steward.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/vampire/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/arcanist.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/vampire/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/whisper.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/vampire/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/warden.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/vampire/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/pathfinder.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/vampire/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/sage.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/vampire/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/marauder.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/vampire/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/cleric.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/vampire/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/necromancer.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/vampire/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/tactician.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/vampire/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/artificer.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/vampire/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/merchant.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/vampire/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/berserker.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/vampire/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/inquisitor.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/vampire/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/diplomat.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/vampire/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/ranger.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/vampire/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/warlock.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/vampire/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Vampire",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/vampire/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/vampire/apothecary.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/centaur/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/vanguard.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/centaur/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/steward.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/centaur/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/arcanist.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/centaur/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/whisper.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/centaur/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/warden.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/centaur/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/pathfinder.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/centaur/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/sage.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/centaur/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/marauder.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/centaur/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/cleric.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/centaur/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/necromancer.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/centaur/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/tactician.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/centaur/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/artificer.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/centaur/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/merchant.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/centaur/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/berserker.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/centaur/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/inquisitor.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/centaur/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/diplomat.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/centaur/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/ranger.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/centaur/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/warlock.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/centaur/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Centaur",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/centaur/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/centaur/apothecary.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/tidefolk/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/vanguard.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/tidefolk/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/steward.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/tidefolk/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/arcanist.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/tidefolk/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/whisper.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/tidefolk/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/warden.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/tidefolk/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/pathfinder.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/tidefolk/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/sage.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/tidefolk/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/marauder.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/tidefolk/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/cleric.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/tidefolk/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/necromancer.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/tidefolk/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/tactician.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/tidefolk/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/artificer.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/tidefolk/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/merchant.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/tidefolk/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/berserker.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/tidefolk/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/inquisitor.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/tidefolk/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/diplomat.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/tidefolk/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/ranger.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/tidefolk/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/warlock.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/tidefolk/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Tidefolk",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/tidefolk/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tidefolk/apothecary.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/lycan/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/vanguard.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/lycan/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/steward.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/lycan/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/arcanist.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/lycan/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/whisper.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/lycan/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/warden.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/lycan/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/pathfinder.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/lycan/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/sage.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/lycan/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/marauder.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/lycan/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/cleric.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/lycan/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/necromancer.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/lycan/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/tactician.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/lycan/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/artificer.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/lycan/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/merchant.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/lycan/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/berserker.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/lycan/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/inquisitor.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/lycan/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/diplomat.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/lycan/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/ranger.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/lycan/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/warlock.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/lycan/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Lycan",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/lycan/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/lycan/apothecary.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/avian/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/vanguard.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/avian/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/steward.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/avian/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/arcanist.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/avian/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/whisper.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/avian/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/warden.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/avian/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/pathfinder.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/avian/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/sage.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/avian/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/marauder.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/avian/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/cleric.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/avian/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/necromancer.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/avian/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/tactician.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/avian/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/artificer.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/avian/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/merchant.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/avian/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/berserker.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/avian/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/inquisitor.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/avian/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/diplomat.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/avian/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/ranger.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/avian/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/warlock.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/avian/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Avian",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/avian/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/avian/apothecary.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/ogre/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/vanguard.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/ogre/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/steward.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/ogre/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/arcanist.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/ogre/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/whisper.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/ogre/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/warden.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/ogre/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/pathfinder.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/ogre/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/sage.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/ogre/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/marauder.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/ogre/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/cleric.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/ogre/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/necromancer.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/ogre/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/tactician.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/ogre/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/artificer.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/ogre/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/merchant.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/ogre/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/berserker.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/ogre/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/inquisitor.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/ogre/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/diplomat.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/ogre/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/ranger.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/ogre/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/warlock.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/ogre/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Ogre",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/ogre/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/ogre/apothecary.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Vanguard",
+                       "path":  "/assets/identities/combinations/tabaxi/vanguard.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/vanguard.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Steward",
+                       "path":  "/assets/identities/combinations/tabaxi/steward.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/steward.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Arcanist",
+                       "path":  "/assets/identities/combinations/tabaxi/arcanist.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/arcanist.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Whisper",
+                       "path":  "/assets/identities/combinations/tabaxi/whisper.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/whisper.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Warden",
+                       "path":  "/assets/identities/combinations/tabaxi/warden.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/warden.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Pathfinder",
+                       "path":  "/assets/identities/combinations/tabaxi/pathfinder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/pathfinder.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Sage",
+                       "path":  "/assets/identities/combinations/tabaxi/sage.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/sage.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Marauder",
+                       "path":  "/assets/identities/combinations/tabaxi/marauder.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/marauder.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Cleric",
+                       "path":  "/assets/identities/combinations/tabaxi/cleric.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/cleric.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Necromancer",
+                       "path":  "/assets/identities/combinations/tabaxi/necromancer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/necromancer.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Tactician",
+                       "path":  "/assets/identities/combinations/tabaxi/tactician.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/tactician.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Artificer",
+                       "path":  "/assets/identities/combinations/tabaxi/artificer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/artificer.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Merchant",
+                       "path":  "/assets/identities/combinations/tabaxi/merchant.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/merchant.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Berserker",
+                       "path":  "/assets/identities/combinations/tabaxi/berserker.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/berserker.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Inquisitor",
+                       "path":  "/assets/identities/combinations/tabaxi/inquisitor.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/inquisitor.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Diplomat",
+                       "path":  "/assets/identities/combinations/tabaxi/diplomat.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/diplomat.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Ranger",
+                       "path":  "/assets/identities/combinations/tabaxi/ranger.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/ranger.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Warlock",
+                       "path":  "/assets/identities/combinations/tabaxi/warlock.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/warlock.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Siege Engineer",
+                       "path":  "/assets/identities/combinations/tabaxi/siege-engineer.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/siege-engineer.png"
+                   },
+                   {
+                       "race":  "Tabaxi",
+                       "calling":  "Apothecary",
+                       "path":  "/assets/identities/combinations/tabaxi/apothecary.jpg",
+                       "width":  600,
+                       "height":  800,
+                       "source":  "identity-scenes-v2/tabaxi/apothecary.png"
+                   }
+               ]
+}
